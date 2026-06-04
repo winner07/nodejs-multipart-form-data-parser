@@ -1,0 +1,6 @@
+# Ignore artifacts:
+dist
+
+.idea
+**/.git
+**/node_modules

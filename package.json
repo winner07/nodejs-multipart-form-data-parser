@@ -1,0 +1,45 @@
+{
+  "name": "multi-parser",
+  "version": "1.0.0",
+  "description": "multipart/form-data request body parser for Node.js. It   can parse form data including files and save them to storage as soon as they are available in request body using Node.js Streams and Buffers.",
+  "scripts": {
+    "dev": "npm run type-check && node --import=tsx --watch server-express.ts",
+    "type-check": "tsc",
+    "build": "tsc -p tsconfig.build.json",
+    "format": "prettier --write .",
+    "lint": "eslint \"**/*.{js,ts,html}\""
+  },
+  "keywords": [
+    "form",
+    "post",
+    "multipart",
+    "form-data",
+    "nodejs",
+    "express",
+    "middleware",
+    "parsing",
+    "file-upload"
+  ],
+  "author": "Andrii Taradiuk <andreyt007@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=12.22.7"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "multi-parser": "file:dist"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.2",
+    "eslint": "^10.3.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.6.0",
+    "prettier": "3.8.3",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.3"
+  }
+}

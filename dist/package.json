@@ -1,0 +1,31 @@
+{
+  "name": "multi-parser",
+  "version": "1.0.0",
+  "description": "multipart/form-data body parser for Node.js. It can parse form data including files and save them to storage as soon as they are available in request body using Node.js Streams and Buffers.",
+  "keywords": [
+    "form",
+    "post",
+    "multipart",
+    "form-data",
+    "nodejs",
+    "express",
+    "middleware",
+    "parsing",
+    "file-upload",
+    "file-saving",
+    "stream",
+    "buffer"
+  ],
+  "author": "Andrii Taradiuk <andreyt007@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=12.22.7"
+  },
+  "exports": {
+    "import": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  }
+}

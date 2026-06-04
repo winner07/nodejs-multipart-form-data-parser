@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      label:not(.inline) {
+        display: block;
+      }
+    </style>
+    <title>Home</title>
+  </head>
+
+  <body>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <div>
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" />
+      </div>
+      <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" />
+      </div>
+      <div>
+        <label for="male" class="inline">Male</label>
+        <input type="radio" id="male" name="sex" value="Male" />
+        <label for="female" class="inline">Female</label>
+        <input type="radio" id="female" name="sex" value="Female" />
+      </div>
+      <div>
+        <label for="skills">Skills</label>
+        <select name="skills" id="skills" multiple>
+          <option value="JavaScript">JavaScript</option>
+          <option value="TypeScript">TypeScript</option>
+          <option value="HTML5">HTML5</option>
+          <option value="CSS3">CSS3</option>
+        </select>
+      </div>
+      <div>
+        <label for="file">File</label
+        ><input type="file" id="file" name="file" multiple />
+      </div>
+      <div>
+        <label for="details">Details</label
+        ><textarea id="details" name="details" cols="100" rows="5"></textarea>
+      </div>
+      <button>Login</button>
+    </form>
+  </body>
+</html>
